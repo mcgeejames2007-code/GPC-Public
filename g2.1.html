@@ -1,0 +1,84 @@
+<!-- Student Name: James -->
+
+<!-- Declares the document type as HTML5 to the browser -->
+<!DOCTYPE html>
+
+<!-- The root element that wraps all content on the page -->
+<html>
+
+  <!-- The head section contains metadata and settings not visible on the page -->
+  <head>
+    
+    <!-- Sets the character encoding for the page to standard UTF-8 -->
+    <meta charset="UTF-8">
+    
+    <!-- Sets the title that appears on the browser tab -->
+    <title>Predecessor Meme Arena</title>
+    
+    <!-- Links your main.css page to maintain styling consistency across the site -->
+    <link rel="stylesheet" href="main.css">
+
+  <!-- Closing tag for the head section -->
+  </head>
+
+  <!-- The body section contains all visible content on the webpage -->
+  <body>
+
+    <!-- A container div to hold our styled layout together -->
+    <div class="container">
+
+      <!-- Header tags wrapping the main visible title layout -->
+      <header>
+        <!-- The main visible header (h1) for the page title -->
+        <h1>Welcome to My Code & Meme Page</h1>
+      <!-- Closing tag for the header section -->
+      </header>
+
+      <!-- Opening paragraph layout tag -->
+      <p>
+        Coding this page was a success! Control the meme engine using the commands below:
+      <!-- Closing paragraph tag -->
+      </p>
+
+      <!-- Form container element housing our event-driven buttons together -->
+      <form id="controlForm" onsubmit="return false;">
+        
+        <!-- Start button triggering the start movement routine on click -->
+        <button type="button" id="startBtn" onclick="triggerStartEvent();">Start Motion</button>
+        
+        <!-- Stop button triggering the stop movement routine on click, initialized to disabled status -->
+        <button type="button" id="stopBtn" onclick="triggerStopEvent();" disabled>Stop Motion</button>
+
+      <!-- Closing form tag -->
+      </form>
+
+      <!-- Status text message log display area tracking user acceptance verification messages -->
+      <h3 id="engineStatus" style="color: #00ffcc; margin-top: 15px;">Meme Engine: Idle</h3>
+
+      <!-- Relative structural wrapper layout block preventing the animated image from flying outside the container boundaries -->
+      <div id="canvasBox" style="position: relative; width: 100%; height: 400px; overflow: hidden; margin-top: 20px;">
+        
+        <!-- The interactive target meme image positioned absolutely to allow continuous coordinate shift updates -->
+        <img id="memeImage" src="meme.jpeg" style="position: absolute; left: 0px; top: 0px; max-width: 200px; height: auto;">
+
+      <!-- Closing canvas wrapper layout block -->
+      </div>
+
+      <!-- Footer tags wrapping the bottom design text -->
+      <footer>
+        <!-- Simple text for the bottom of the page layout structure -->
+        <p>Created with code and moving parts.</p>
+      <!-- Closing tag for the footer section -->
+      </footer>
+
+    <!-- Closing tag for the layout container -->
+    </div>
+
+    <!-- External JavaScript file inclusion linked at the bottom for clean DOM rendering -->
+    <script src="move.js"></script>
+
+  <!-- Closing tag for the body section -->
+  </body>
+
+<!-- Closing tag for the entire HTML document -->
+</html>
